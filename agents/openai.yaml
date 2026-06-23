@@ -1,0 +1,6 @@
+interface:
+  display_name: "职场钝感力回复"
+  short_description: "生成职场钝感力回复、内心OS翻译和避雷改写"
+  default_prompt: "Use $workplace-dunganli-replies to draft a playful, safe, relationship-aware workplace reply."
+policy:
+  allow_implicit_invocation: true
